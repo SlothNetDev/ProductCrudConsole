@@ -1,0 +1,14 @@
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/bin/Debug/net8.0/CSharpproject
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/bin/Debug/net8.0/CSharpproject.deps.json
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/bin/Debug/net8.0/CSharpproject.runtimeconfig.json
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/bin/Debug/net8.0/CSharpproject.dll
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/bin/Debug/net8.0/CSharpproject.pdb
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/CSharpproject.GeneratedMSBuildEditorConfig.editorconfig
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/CSharpproject.AssemblyInfoInputs.cache
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/CSharpproject.AssemblyInfo.cs
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/CSharpproject.csproj.CoreCompileInputs.cache
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/CSharpproject.dll
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/refint/CSharpproject.dll
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/CSharpproject.pdb
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/CSharpproject.genruntimeconfig.cache
+/home/slothnetdev/Documents/CSharpproject/CSharpproject/obj/Debug/net8.0/ref/CSharpproject.dll
